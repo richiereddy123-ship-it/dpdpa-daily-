@@ -1,0 +1,20 @@
+---
+title: "Privacy Law Roundup — December 12, 2026"
+date: 2026-12-12 00:00:24 +0530
+categories: [news, roundup]
+tags: [dpdpa, india, privacy, global, news]
+---
+
+## India: Regulatory Updates
+
+As India advances into Phase II of the Digital Personal Data Protection Act (DPDPA), organizations face a tightening window of less than six months to align with core compliance mandates. Legal experts emphasize that institutions must rapidly operationalize board-ready strategies to manage data fiduciary obligations and upcoming statutory rules. ([Source](https://news.google.com/rss/articles/CBMijAJBVV95cUxQSnJ0NVF4TjZJMFk1VHJEaTRZWnQ2ZDA2M3QwYm00S09PaFhkWldhVkFKRkc2NHpWeEk0R3dOQ3NOTzh5XzJIVDd4M1Q5Q3czeXhaNTEyaXpwdVJ3NjltUzF2OWQ0WFlubDdYU2R2dVA1bVQ3eWthdDE0TXF3S3p6RXk5NWRzLV9tbXdMUTNQcjhXVjRidXc1NWVnNDh2X2pvV0dTTDJ6OEZVQlp0VUtkOGhYblZETWFKVzlmTUtOSGFJalVwM1NDa0pWR2ZFWTBEU2FKclh0T2dJNWNNMlhsTElIUUpFR1hpbTV3UmZYSk9mN0JKSFRGYkhvS0gtWERLS2FKOUxJeE9fQ1dj?oc=5))
+
+Educational institutions are being warned that classrooms and student databases are fully subject to the DPDPA, requiring immediate review of how schools process minor data and manage institutional records. Concurrently, legal analysts are untangling the complex treatment of legacy personal data collected prior to the legislation taking effect, which requires careful inventorying and potentially fresh notices. ([Source](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaWJLNjlhQVh0Zk11UENqM2dITFFJMTlMWTRmRXZUeXZrNGhYYXprOVVPWHFNZUNqWG5HV0MzUzlseFlMMXR1dXV3NkpHQ29NdnM2Y2w0amJwUGtUYzBTVVlDQmt5RXFLb3o1QzBGTDBPNmZoSU5NdFR2VGJ4SlhxSENkblk2c2Nlc2IzZGZGVnRqbnd5SXoxZzVyVm9fdll4VmVUaElONjJqZjUxM3ZKOHdGTjF0RHVSRXo4dEk0c083dw?oc=5), [Source](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPUlA1VjdhQ0lfUFNJTk5CS0p1WmxGUU1FNk5TVEdxOXg2RHkydElpcnV0cXlRdXpnWlVQVHBwRWdUZ3BVcHdYX25GVGY3Rll5VlRtbFN6QlFWUQ?oc=5))
+
+The Indian Supreme Court is preparing to adjudicate challenges concerning the constitutional validity of the DPDPA and the practical tensions between the statutory right to be forgotten and the broader right to privacy under Article 21. Meanwhile, tech and legal ecosystems are evaluating how the data protection framework intersects with emerging AI litigation, particularly regarding how generative AI developers handle scraped datasets under Indian law. ([Source](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZDNSREVWMTNtZ0M1TzhkSkFrVXRxWlA0bDJfdlhQNVZldVM0dDA0ZnQ3TG1oWFgyWDhqT18xSWNOQUNQUnJsWmstREhYZ1p3NDJLbjZHanB0Z0FRUV96MU0tMWtlSEFNN2w5WGVpMUw4ZWlObUc2eXlnZlh4R3JWS1NHSEQxb3dnOUFYOVk4eTlQcU9TNV85M1FDLWhIWmFKT19YR3R0SHJpWjlvUVZDU0JPcFE1OUxZc2ZFMlJ6VjdSVDJ4dmd5VHBMR1lhYzVtRGRDY2pPdG1ZVE9N?oc=5), [Source](https://news.google.com/rss/articles/CBMioAFBVV95cUxPbU1sYkRyai1qeW44bzdJVUlDX0cyTmgzdThLbThUc29qa2otT2lDdnZVV2Vpa29HSWNYeDlGTnZpeTh0MGFKWEJwOVpxX0dScC1KMDdoR3k4c2IxSExxUUJuVGNYbXFTaWFuWXFJWWFtcVdmTWlILU9kdmIzUnJuREpQak15WTcyOHZzazE4N2VPVHlrZmhXVU1HU3RlTG0y?oc=5))
+
+## Global Compliance & Comparative Markets
+
+As Indian privacy rules mature, comparisons to the European Union's GDPR highlight potential pressures on digital advertising revenues and cross-border monetization models. Enterprises are increasingly adopting specialized governance platforms—such as newly launched DPDPA-specific privacy suites—to automate compliance workflows across both Indian and international jurisdictions. ([Source](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRnVEay1XT3JXYVpheFVvdVlMcFFDYkVTZ0RGRDRFT1BQYU1QcDdFLWdGbXpyUm9DTk1LdWZLOF9XelhvMHh3ZkZCR0h4VDFOWDFEeXE0SFRXbEZvaXRIb0ZOR3hiSG9RVDNfVFZSVGlhdll6QlA0Nmo5aU9xbnNHM1ktZGFfcDB3?oc=5), [Source](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdC1hUjJlZzdsekZIUWx2eXpSV3VzOU9ZbzkxR2VEWnQ2anpEUlgxTzJqcDYxUzhublBLRWxPMzg1TDU5M1R2QUJVbFNQR1ZUWU5wakhwRUM4OHZpSnBPZVJzRkNESHpkNEU0RDFYZXlFMldXZmFad3EteEc3aVRXaHRySkdfemFqWEFBSldFQVRVQjU5MGU1QVdpbXNVRXVkcGxGUXlkV0xKQQ?oc=5))
+
+Why it matters: As domestic regulators enforce strict new accountability standards under the DPDPA, Indian firms must simultaneously navigate comparative global compliance pressures and complex constitutional litigation at home.
