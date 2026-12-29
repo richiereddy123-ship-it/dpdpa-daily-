@@ -1,0 +1,20 @@
+---
+title: "Privacy Law Roundup — December 29, 2026"
+date: 2026-12-29 15:21:40 +0530
+categories: [news, roundup]
+tags: [dpdpa, india, privacy, global, news]
+---
+
+## India: Regulatory Updates and Deadlines
+
+The Ministry of Electronics and Information Technology has confirmed that organizations will not receive deadline extensions beyond May 2027 to achieve full adherence to the Digital Personal Data Protection framework. Businesses must accelerate their structural adjustments to meet core accountability mandates before this hard cutoff ([Hindustan Times](https://news.google.com/rss/articles/CBMiyAFBVV95cUxON0VfZGtHaEV0Yzh3aXdEVFp0UHlWLWxrNkhnUDhtRGFNcHlFcGZGczgzb1prY29uanpTZjFaSUNRYkdWMndTUzI2NEQ5cUZuaDlpYmRZOGJNN0xVX1VQbFp6SXFWcHhGNjBSdEM0NGVUOXBEZGJzODJHLUpkdUhlM2Rna1hMU2QxcTBDSGlucFJuT2tBeHJwdkNxX3ZqVUZ6RE9QcGpUUHY0NTcwNFo2VWpRblA5MVdoWTBOdjlKaGZvWV9pdFRVbdIBzgFBVV95cUxOM2FsODFCOFR6bEJaLTZQWW5wRDRsQkx0TXFSVWNLMDVCaWpiVWozQXZOcHhfYm1YOWR1Wk9wQXQxbXJYcUZkdXFrVkt3cUsweXZvaW55SGFnR0o3RHlOeFJlODY0eDk1YW93NENQckdyR2dmY3ZOeGlBd3FSSHJ1eXpYYjlhLW9rcXFHZlM0W1VSmpHZWNrd2p6aHlnYUVnbmtzWUF0aU5tbGNCNG5keHhiWTdNRDh1eVpkck1ETVpXR240b0hmRmFwU2ZJQQ?oc=5)).
+
+As Phase II of the legislation takes effect, enterprises are evaluating legacy holdings and operationalizing consent architectures. Legal specialists note that educational institutions and physical surveillance setups, such as CCTV deployments, fall squarely within the statutory scope and require immediate policy overhauls ([Cyril Amarchand Mangaldas](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaWJLNjlhQVh0Zk11UENqM2dITFFJMTlMWTRmRXZUeXZrNGhYYXprOVVPWHFNZUNqWG5HV0MzUzlseFlMMXR1dXV3NkpHQ29NdnM2Y2w0amJwUGtUYzBTVVlDQmt5RXFLb3o1QzBGTDBPNmZoSU5NdFR2VGJ4SlhxSENkblk2c2Nlc2IzZGZGVnRqbnd5SXoxZzVyVm9fdll4VmVUaElONjJqZjUxM3ZKOHdGTjF0RHVSRXo4dEk0c083dw?oc=5)). Meanwhile, the Supreme Court of India is preparing to examine challenges questioning the overall constitutional validity of the statute ([Legal 500](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZDNSREVWMTNtZ0M1TzhkSkFrVXRxWlA0bDJfdlhQNVZldVM0dDA0ZnQ3TG1oWFgyWDhqT18xSWNOQUNQUnJsWmstREhYZ1p3NDJLbjZHanB0Z0FRUV96MU0tMWtlSEFNN2w5WGVpMUw4ZWlObUc2eXlnZlh4R3JWS1NHSEQxb3dnOUFYOVk4eTlQcU9TNV85M1FDLWhIWmFKT19YR3R0SHJpWjlvUVZDU0JPcFE1OUxZc2ZFMlJ6VjdSVDJ4dmd5VHBMR1lhYzVtRGRDY2pPdG1ZVE9N?oc=5)).
+
+## Compliance Tools and Global Strategies
+
+Technology vendors are rolling out specialized toolkits, such as new consent management platforms aimed at helping local firms automate preference tracking under the DPDP framework ([CXOToday.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxORXlyWkN2QkRfbWNaMDMtWkd6LXQzVUU0ZVhBMlI1Z1drOFJWYWlMdGNkU0FjTTRwT24wYUpIZU5Qd2tzVEg3dTV5cy14ODBSTTlXUnQ1THU3SDZHc0IzSHlOQnpCLUlkeUV2V1pTNlVLNVRHR2FDb1FWU2JVZ3RQbDQydkhTY0FRbjV5cGwzNkVBTVFmdEo4dnV6ZlN0UmUtM0dwOTVwVTNvREp4dU9ncXBNSHhrUGVHaXltZGtPczJna3BpZGdub1ExSEl6eXctTm40dnRBT0NOVEU?oc=5)). Privacy professionals suggest that multinational corporations operating in India can streamline their compliance overhead by mapping existing GDPR and CCPA frameworks to local statutory demands ([IAPP](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZEdEQ3FuejU3NUpOdjFXam5FOWhYWmFKLXB1aTRoRGxVb2x3cy1kX3drMjNLUVNHR0xBYzZwM1luSXlBZm51UkxKRDdIVHIxMXZZWUI1ZWVSeEtqd1FUY1lBcnRGb1hDOXpVQ2hqenQyR3ZxVm9SUnN2SjF1dDU0SkIyWG1tRnY1eEViZWxnSDh0WGIyQUhwWlZfRlZobS1mVGFhc2dRSmdJa1FiNUE?oc=5)).
+
+Digital advertising ecosystems face distinct pressures as strict consent requirements mirror early European challenges regarding programmatic ad revenues ([MediaBrief](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRnVEay1XT3JXYVpheFVvdVlMcFFDYkVTZ0RGRDRFT1BQYU1QcDdFLWdGbXpyUm9DTk1LdWZLOF9XelhvMHh3ZkZCR0h4VDFOWDFEeXE0SFRXbEZvaXRIb0ZOR3hiSG9RVDNfVFZSVGlhdll6QlA0Nmo5aU9xbnNHM1ktZGFfcDB3?oc=5)).
+
+Why it matters: As India cements strict domestic compliance timelines under the DPDPA, global technology providers are adapting mature privacy frameworks to navigate cross-border regulatory convergence.
